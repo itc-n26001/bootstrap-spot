@@ -1,0 +1,27 @@
+```css
+/* ユニコーンガンダムのテーマカラー */
+
+.bg-unicorn {
+  background-color: #173b65;
+}
+
+.btn-unicorn {
+  color: white;
+  background-color: #287bc1;
+  border-color: #287bc1;
+}
+
+.btn-unicorn:hover {
+  color: white;
+  background-color: #173b65;
+  border-color: #173b65;
+}
+
+/* メイン画像 */
+.hero {
+  background-image: url("images/cover.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+```
